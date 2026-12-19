@@ -1,0 +1,59 @@
+:root {
+  --primary-blue: #0052cc;
+  --primary-blue-dark: #003d99;
+  --accent-orange: #ff6b00;
+  --accent-orange-hover: #e65f00;
+  --text-dark: #1a1a1a;
+  --text-muted: #666666;
+  --bg-light: #ffffff;
+  --border-color: #e0e0e0;
+  --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text-dark);
+  background-color: #f5f7fa;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn-orange {
+  background-color: var(--accent-orange);
+  color: #fff;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-orange:hover {
+  background-color: var(--accent-orange-hover);
+}
